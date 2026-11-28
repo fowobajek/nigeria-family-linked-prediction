@@ -1,0 +1,6 @@
+# Local inputs, survey data, fitted objects and results remain private.
+*
+!/.gitignore
+!/README.md
+!/input_files.csv
+!/*.R
